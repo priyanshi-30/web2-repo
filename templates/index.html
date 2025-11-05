@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GreenFresh Grocery</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+  <header>
+    <div class="brand">GreenFresh Grocery</div>
+
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="{{ url_for('home') }}">Home</a>
+      <a href="{{ url_for('fruits') }}">Fruits</a>
+      <a href="{{ url_for('vegetables') }}">Vegetables</a>
+      <a href="{{ url_for('groceries') }}">Groceries</a>
+      <a href="{{ url_for('register_page') }}">Register</a>
+      <a href="{{ url_for('login_page') }}">Login</a>
+    </nav>
+
+    <button id="cart-icon" aria-label="Toggle cart">🛒 <span id="cart-count">0</span></button>
+  </header>
+
+  <div class="scroll-ad">
+    <marquee>🔥 Mega Sale: Upto 50% Off on Fresh Fruits & Vegetables! Limited Time Offer! 🔥</marquee>
+  </div>
+
+  <aside id="cart-container" class="cart-container" aria-live="polite">
+    <h2>🛒 Cart</h2>
+    <ul id="cart-items"></ul>
+    <p id="cart-total">Total: ₹0</p>
+    <button id="clear-cart" class="clear-btn">Clear cart</button>
+  </aside>
+
+  <main>
+    <section class="product-grid">
+      <!-- Add your product cards here (same as your original index.html) -->
+    </section>
+  </main>
+  <div class="product-card" data-name="Fresh Apples" data-price="120">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/1/15/Red_Apple.jpg" alt="Fresh Apples">
+        <h3>Fresh Apples</h3>
+        <p class="price">₹120/kg</p>
+        <button class="add-to-cart" data-name="Fresh Apples" data-price="120">Add to Cart</button>
+      </div>
+
+
+ <div class="product-card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYbO8jhE0xgrENfXeS6H6K_a08oLL9s5cyeg&s" alt="Milk">
+        <h3>Full Cream Milk</h3>
+        <p class="price">₹60/L</p>
+        <button class="add-to-cart" data-name="Milk" data-price="60">Add to Cart</button>
+      </div>
+
+      <!-- 3 -->
+      <div class="product-card">
+        <img src="https://www.allrecipes.com/thmb/9r-f-EM31a7FXKkIRNLWgxd-5II=/0x512/filters:no_upscale():max_bytes(150000):strip_icc()/8721666-Copycat-Cheesecake-Factory-Brown-Bread-ddmfs-4x3-ccabd963c6b44b679ce95ff84397703c.jpg" alt="Bread">
+        <h3>Brown Bread</h3>
+        <p class="price">₹35/pack</p>
+        <button class="add-to-cart" data-name="Brown Bread" data-price="35">Add to Cart</button>
+      </div>
+
+      <!-- 4 -->
+      <div class="product-card">
+        <img src="https://bsmedia.business-standard.com/_media/bs/img/article/2022-03/21/full/1647851191-8337.jpg" alt="Rice">
+        <h3>Basmati Rice</h3>
+        <p class="price">₹90/kg</p>  
+        <button class="add-to-cart" data-name="Basmati Rice" data-price="90">Add to Cart</button>
+      </div>
+
+      <!-- 5 -->
+      <div class="product-card">
+        <img src="https://food.fnr.sndimg.com/content/dam/images/food/fullset/2020/07/14/0/FNK_RASPBERRY-JAM_H-f_s4x3.jpg.rend.hgtvcom.616.462.suffix/1594744145163.webp" alt="Jam">
+        <h3>Jam</h3>
+        <p class="price">₹90</p>
+        <button class="add-to-cart" data-name="Jam" data-price="90">Add to Cart</button>
+      </div>
+
+      <!-- 6 -->
+      <div class="product-card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/9/90/Hapus_Mango.jpg" alt="Mangoes">
+        <h3>Mangoes</h3>
+        <p class="price">₹120/kg</p>
+        <button class="add-to-cart" data-name="Mangoes" data-price="120">Add to Cart</button>
+      </div>
+
+      <!-- 7 -->
+      <div class="product-card">
+        <img src="https://png.pngtree.com/png-vector/20241225/ourmid/pngtree-delicious-black-grapes-png-image_14877346.png" alt="Grapes">
+        <h3>Grapes</h3>
+        <p class="price">₹90/kg</p>
+        <button class="add-to-cart" data-name="Grapes" data-price="90">Add to Cart</button>
+      </div>
+
+      <!-- 8 -->
+      <div class="product-card">
+        <img src="https://www.jiomart.com/images/product/original/590003538/cabbage-per-pc-approx-600-g-1000-g-product-images-o590003538-p590003538-0-202408070949.jpg?im=Resize=(1000,1000)" alt="Cabbage">
+        <h3>Cabbage</h3>
+        <p class="price">₹40/kg</p>
+        <button class="add-to-cart" data-name="Cabbage" data-price="40">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="https://static.toiimg.com/photo/105672842.cms" alt="Carrots">
+        <h3>Carrots</h3>
+        <p class="price">₹50/kg</p>
+        <button class="add-to-cart" data-name="Carrot" data-price="50">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/0/03/Broccoli_and_cross_section_edit.jpg" alt="Broccoli">
+        <h3>Broccoli</h3>
+        <p class="price">₹120/kg</p>
+        <button class="add-to-cart" data-name="Broccoli" data-price="120">Add to Cart</button>
+      </div>
+      
+      <div class="product-card">
+        <img src="https://media.post.rvohealth.io/wp-content/uploads/sites/3/2020/02/324844_2200-732x549.jpg" alt="Oil">
+        <h3>Oil</h3>
+        <p class="price">₹130/kg</p>
+        <button class="add-to-cart" data-name="Oil" data-price="130">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="https://cdn.britannica.com/45/126445-050-4C0FA9F6/Kiwi-fruit.jpg" alt="Kiwi">
+        <h3>Kiwi</h3>
+        <p class="price">₹360/kg</p>
+        <button class="add-to-cart" data-name="Kiwi" data-price="360">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/4/43/Ambersweet_oranges.jpg" alt="Orange">
+        <h3>Orange</h3>
+        <p class="price">₹50/kg</p>
+        <button class="add-to-cart" data-name="Orange" data-price="50">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="https://www.simplotfoods.com/_next/image?url=https%3A%2F%2Fimages.ctfassets.net%2F0dkgxhks0leg%2FRKiZ605RAV8kjDQnxFCWP%2Fb03b8729817c90b29b88d536bfd37ac5%2F9-Unusual-Uses-For-Potatoes.jpg%3Ffm%3Dwebp&w=1920&q=75" alt="Potato">
+        <h3>Potato</h3>
+        <p class="price">₹40/kg</p>
+        <button class="add-to-cart" data-name="Potato" data-price="40">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="https://www.healthxchange.sg/adobe/dynamicmedia/deliver/dm-aid--7f272a4e-bae5-42d0-ad04-d96dea3764ee/pumpkin-health-benefits-nutrition-facts.jpg?preferwebp=true" alt="Pumpkin">
+        <h3>Pumpkin</h3>
+        <p class="price">₹65/kg</p>
+        <button class="add-to-cart" data-name="Pumpkin" data-price="65">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="https://images-cdn.ubuy.co.in/6352536f46f3be4b2d200d24-morton-salt-iodized-26-ounce.jpg" alt="Salt">
+        <h3>Salt</h3>
+        <p class="price">₹30/kg</p>
+        <button class="add-to-cart" data-name="Salt" data-price="30">Add to Cart</button>
+      </div>
+
+  <section class="contact-section">
+    <h2>Contact Us</h2>
+    <p>Email: <a href="mailto:info@greenfresh.com">info@greenfresh.com</a></p>
+    <p>Phone: +91 98765 43210</p>
+    <p>Address: GreenFresh Grocery, Main Market Road, Pune</p>
+
+    <footer class="inner-footer">
+      <p>&copy; 2025 GreenFresh Grocery | All Rights Reserved</p>
+    </footer>
+  </section>
+
+  <script src="{{ url_for('static', filename='script.js') }}" defer></script>
+</body>
+</html>

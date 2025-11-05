@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Fruits - GreenFresh Grocery</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="brand">GreenFresh Grocery</div>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="fruits.html">Fruits</a>
+      <a href="vegetables.html">Vegetables</a>
+      <a href="groceries.html">Groceries</a>
+      <a href="register.html">Register</a>
+    </nav>
+    <button id="cart-icon" aria-label="Toggle cart">🛒 <span id="cart-count">0</span></button>
+  </header>
+
+  <div class="scroll-ad">
+    <marquee>🍎 Fresh Fruits Everyday – Best Prices Guaranteed 🍎</marquee>
+  </div>
+
+  <aside id="cart-container" class="cart-container" aria-live="polite">
+    <h2>🛒 Cart</h2>
+    <ul id="cart-items"></ul>
+    <p id="cart-total">Total: ₹0</p>
+    <button id="clear-cart" class="clear-btn">Clear cart</button>
+  </aside>
+
+  <main>
+    <section class="product-grid">
+      <div class="product-card" data-name="Apple" data-price="120">
+        <img src="apples.webp" alt="Apple">
+        <h3>Apple</h3>
+        <p class="price">₹120/kg</p>
+        <button class="add-to-cart" data-name="Apple" data-price="120">Add to Cart</button>
+      </div>
+
+      <div class="product-card" data-name="Mangoes" data-price="120">
+        <img src="mangoes.webp" alt="Mangoes">
+        <h3>Mangoes</h3>
+        <p class="price">₹120/kg</p>
+        <button class="add-to-cart" data-name="Mangoes" data-price="120">Add to Cart</button>
+      </div>
+
+      <div class="product-card" data-name="Grapes" data-price="90">
+        <img src="grapes.webp" alt="Grapes">
+        <h3>Grapes</h3>
+        <p class="price">₹90/kg</p>
+        <button class="add-to-cart" data-name="Grapes" data-price="90">Add to Cart</button>
+      </div>
+
+      <div class="product-card" data-name="Kiwi" data-price="360">
+        <img src="kiwi.png" alt="Kiwi">
+        <h3>Banana</h3>
+        <p class="price">₹360/kg</p>
+        <button class="add-to-cart" data-name="Kiwi" data-price="360">Add to Cart</button>
+      </div>
+
+    
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 GreenFresh Grocery | All Rights Reserved</p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

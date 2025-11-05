@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Fruits - GreenFresh Grocery</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="brand">GreenFresh Grocery</div>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="fruits.html">Fruits</a>
+      <a href="vegetables.html">Vegetables</a>
+      <a href="groceries.html">Groceries</a>
+      <a href="register.html">Register</a>
+    </nav>
+    <button id="cart-icon" aria-label="Toggle cart">🛒 <span id="cart-count">0</span></button>
+  </header>
+
+  <div class="scroll-ad">
+    <marquee>🍎 Fresh Vegetables Everyday – Best Prices Guaranteed 🍎</marquee>
+  </div>
+
+  <aside id="cart-container" class="cart-container" aria-live="polite">
+    <h2>🛒 Cart</h2>
+    <ul id="cart-items"></ul>
+    <p id="cart-total">Total: ₹0</p>
+    <button id="clear-cart" class="clear-btn">Clear cart</button>
+  </aside>
+
+  <main>
+    <section class="product-grid">
+      
+     <div class="product-card">
+  <img src="oil.png" alt="Oil">
+  <h3>Oil</h3>
+  <p class="price">₹130/kg</p>
+        <button class="add-to-cart" data-name="Oil" data-price="130">Add to Cart</button>
+    </div>
+
+       <div class="product-card">
+  <img src="salt.png" alt="Salt">
+  <h3>Salt</h3>
+  <p class="price">₹30/kg</p>
+        <button class="add-to-cart" data-name="Salt" data-price="30">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+      <img src="milk.jpg" alt="Milk">
+      <h3>Full Cream Milk</h3>
+      <p class="price">₹60/L</p>
+        <button class="add-to-cart" data-name="Milk" data-price="60">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+      <img src="brown bread.jpg" alt="Bread">
+      <h3>Brown Bread</h3>
+      <p class="price">₹35/pack</p>
+        <button class="add-to-cart" data-name="Brown Bread" data-price="35">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+      <img src="basmatirice.jpg" alt="Rice">
+      <h3>Basmati Rice</h3>
+      <p class="price">₹90/kg</p>  
+      <button class="add-to-cart" data-name="Basmati Rice" data-price="90">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+      <img src="jam.webp" alt="Jam">
+      <h3>Jam</h3>
+      <p class="price">₹90</p>
+            <button class="add-to-cart" data-name="Jam" data-price="90">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+  <img src="pumpkin.png" alt="Pumpkin">
+  <h3>Pumpkin</h3>
+  <p class="price">₹65/kg</p>
+        <button class="add-to-cart" data-name="Pumpkin" data-price="65">Add to Cart</button>
+    </div>
+
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 GreenFresh Grocery | All Rights Reserved</p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

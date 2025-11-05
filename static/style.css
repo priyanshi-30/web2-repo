@@ -1,0 +1,330 @@
+:root{
+  --accent:#2ecc71;
+  --brand-dark:#023f1b;
+  --header-grad1: rgb(211,15,15);
+  --header-grad2: rgb(255,166,90);
+  --max-width:1200px;
+}
+
+*{box-sizing:border-box}
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  background: linear-gradient(120deg, #161717, #e6f7f1);
+  color:#222;
+  -webkit-font-smoothing:antialiased;
+}
+
+header {
+  background: linear-gradient(90deg,var(--header-grad1),var(--header-grad2));
+  color: white;
+  padding: 30px 80px;
+  display:flex;
+  align-items:center;
+  gap:12px;
+  justify-content:space-between;
+  flex-wrap:wrap;
+}
+
+.brand {
+  font-weight:700;
+  font-size:50px;
+}
+
+.main-nav {
+  display:flex;
+  gap:12px;
+  flex:1;
+  justify-content:center;
+}
+.main-nav a {
+  color:white;
+  text-decoration:none;
+  font-weight:700;
+font-size:25px;
+  padding:6px 8px;
+  border-radius:6px;
+}
+.main-nav a:hover{background:rgba(255,255,255,0.08)}
+
+#cart-icon{
+  background:transparent;
+  border:none;
+  color:white;
+  font-size:20px;
+  cursor:pointer;
+  display:flex;
+  align-items:center;
+  gap:8px;
+}
+
+#cart-count{
+  background:/* Floating Cart Drawer (Hidden by Default) */
+.cart-container {
+  position: fixed;
+  top: 90px;
+  right: -350px; /* hidden off-screen */
+  width: 300px;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+  padding: 16px;
+  z-index: 1000;
+  transition: right 0.3s ease-in-out;
+}
+
+/* Visible when toggled */
+.cart-container.show {
+  right: 20px;
+}
+
+.cart-container h2 {
+  margin-top: 0;
+  text-align: center;
+  color: var(--brand-dark);
+}
+
+.cart-container ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.cart-container li {
+  padding: 6px 0;
+  border-bottom: 1px solid #ddd;
+  font-size: 15px;
+}
+
+#cart-total {
+  text-align: center;
+  font-weight: bold;
+  color: var(--accent);
+  margin-top: 10px;
+}
+
+.clear-btn {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 600;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.clear-btn:hover {
+  background: var(--brand-dark);
+}
+
+  padding:4px 12px;
+  border-radius:8px;
+  font-size:13px;
+}
+
+.scroll-ad {
+  background: #becc62;
+  padding: 10px 20px;
+  text-align: center;
+  font-weight: 700;
+}
+
+  .product-grid {
+  max-width: var(--max-width);
+  margin: 8px auto 20px; 
+  padding: 0 16px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.product-card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 18px; /* increased padding */
+  text-align: center;
+  box-shadow: 0 5px 10px rgb(231, 222, 222);
+  transition: transform 0.2s, box-shadow 0.2s;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 24px rgba(255, 255, 255, 0.68);
+}
+
+.product-card img {
+  width: 100%;
+  height: 250px; /* increased image height */
+
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.product-card h3 {
+  margin: 6px 0 0;
+  font-size: 20px; /* slightly bigger text */
+}
+
+.product-card .price {
+  color: var(--accent);
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.button-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 8px;
+}
+
+.qty-btn {
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  padding: 8px 12px; /* bigger buttons */
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.qty-display {
+  min-width: 32px;
+  text-align: center;
+  font-weight: 700;
+  font-size: 15px;
+}
+/* ✅ Fix: Floating Cart Drawer (toggle on click) */
+.cart-container {
+  position: fixed;
+  top: 90px;
+  right: -350px; /* hidden off-screen */
+  width: 300px;
+  background: rgba(255, 255, 255, 0.97);
+  backdrop-filter: blur(8px);
+  border-radius: 14px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.25);
+  padding: 18px;
+  z-index: 1000;
+  transition: right 0.3s ease-in-out;
+  color: #222;
+}
+
+/* Visible when toggled */
+.cart-container.show {
+  right: 20px;
+}
+
+.cart-container h2 {
+  margin-top: 0;
+  text-align: center;
+  color: var(--brand-dark);
+}
+
+.cart-container ul {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0;
+  max-height: 220px;
+  overflow-y: auto;
+}
+
+.cart-container li {
+  padding: 6px 0;
+  border-bottom: 1px solid #ccc;
+  font-size: 15px;
+}
+
+#cart-total {
+  text-align: center;
+  font-weight: bold;
+  color: var(--accent);
+  margin-top: 12px;
+}
+
+.clear-btn {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 600;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-top: 12px;
+  transition: 0.2s;
+}
+.clear-btn:hover {
+  background: var(--brand-dark);
+}
+
+/* ✅ Fix: Make cart count visible */
+#cart-count {
+  background: rgba(255, 255, 255, 0.25);
+  padding: 4px 10px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+/* ✅ Fix: Reduce marquee–product gap */
+.scroll-ad {
+  background: #becc62;
+  padding: 10px 20px;
+  text-align: center;
+  font-weight: 700;
+  margin-bottom: 8px; /* reduced gap */
+}
+
+/* ✅ Slightly tighten grid spacing */
+.product-grid {
+  max-width: var(--max-width);
+  margin: 0 auto 20px;
+  padding: 0 16px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+.contact-section {
+  background: #e8f5e9;
+  padding: 40px 20px;
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  margin-top: 40px;
+}
+
+.contact-section h2 {
+  color: var(--brand-dark);
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.contact-section a {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+}
+.contact-section a:hover {
+  text-decoration: underline;
+}
+
+/* ✅ Footer inside the contact section */
+.inner-footer {
+  margin-top: 25px;
+  background: linear-gradient(90deg, var(--header-grad1), var(--header-grad2));
+  color: white;
+  padding: 15px;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 16px;
+}
